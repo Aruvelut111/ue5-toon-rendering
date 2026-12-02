@@ -18,13 +18,13 @@
 
 ## 特效展示
 
-AI 截取和剪辑的 720p 低分辨率特效预览，仅供示意；未连续展示完整过程，也未覆盖全部特效。
+AI 截取和剪辑的 720p 低分辨率特效预览，仅供示意。 下方动图覆盖整段 47.5 秒视频；视频由若干独立片段剪辑组成，未连贯展示完整技能过程，也未覆盖全部特效。
 
 <p align="center">
 <a href="videos/Aimisi_Effects_Showcase_20261202.mp4"><img width="100%" alt="Aimisi 特效预览" src="videos/Aimisi_Effects_Preview_20261202.gif" /></a>
 </p>
 
-[MP4 观看特效展示](videos/Aimisi_Effects_Showcase_20261202.mp4)
+[观看特效展示 MP4](videos/Aimisi_Effects_Showcase_20261202.mp4)
 
 ## 近景效果
 
