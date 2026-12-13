@@ -77,3 +77,13 @@ Ramp 贴图是整个管线的核心控制手段：色阶过渡直接画在贴图
 ### 后期
 
 画面最终经自定义 Pass 做色彩分级与色调映射，叠加 Bloom 合成输出。
+
+## 独立项目模块：玩家 UI
+
+玩家 UI 是复刻工程中的独立功能模块。本展示页汇总官方来源 UI、模块自有原生 Host 运行切片，以及通用的人类 / AI 共用接口设计。
+
+![玩家 UI 模块成果预览](showcases/player-ui-module/player-ui-module-preview.webp)
+
+[玩家 UI 模块展示说明](showcases/player-ui-module/README.md)
+
+画面来自模块研究与受控检查输入；黑色背景是隔离检查场景，不能视为完整产品 HUD 或已接入所有生产状态发布端。研究来源文件仍保存在独立的 Player UI 模块资料包中。
