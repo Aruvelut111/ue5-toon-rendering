@@ -26,6 +26,13 @@ AI 截取和剪辑的 720p 低分辨率特效预览，仅供示意。 下方动�
 
 [观看特效展示 MP4](videos/Aimisi_Effects_Showcase_20261202.mp4)
 
+## 武器渲染展示
+
+Aimisi 专武与默认摩托的独立 WeaponLab 样本渲染展示。视频由已保存的视口画面剪辑并添加平移/推近运镜，不是游戏实机录屏或官方效果等价验证；摩托只展示一种默认外观。
+
+<p align="center">
+<a href="videos/WuWa_Weapon_Render_Showcase_20261202.mp4">观看 37.5 秒武器渲染展示（1920×1080 / 24 fps / 4.44 MB / 无音轨）</a>
+</p>
 ## 近景效果
 
 正面头部细节（面部 SDF 阴影、虹膜高光、头环亮边）：
