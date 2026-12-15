@@ -6,15 +6,28 @@
 <img width="1225" height="749" alt="正面头部" src="images/front_head.png" />
 </p>
 
-## 效果展示
+## 角色渲染技术展示
 
-24 秒实机运镜录屏，2560×1440 / 30 fps，三段直接切接：全身展示 → 头发与头环近景 → 背面转 3/4 侧。PIE 实机逐帧采集，原生分辨率输出，未做补帧或放大。
+2026-12-15 更新：爱弥斯人形与机甲形态的 **TA 视角渲染展示**。基于当前角色渲染 Host，在原角色展示场景中使用 UE Movie Pipeline 进行运行时逐帧渲染，加入局部近景、真实主光方向变化、表情、湿态材质与附着特效。
 
 <p align="center">
-<a href="https://github.com/Aruvelut111/ue5-toon-rendering/raw/master/videos/Aimisi_Showcase50.mp4"><img width="100%" alt="24 秒实机运镜展示（动图预览）" src="videos/preview_showcase50.webp" /></a>
+<a href="https://github.com/Aruvelut111/ue5-toon-rendering/releases/download/character-rendering-20261215/Aimisi_TA_Rendering_Showcase_1440p.mp4"><img width="100%" alt="爱弥斯角色渲染技术展示：裙摆、腿部、面部光照与机甲效果（32 秒节选动图）" src="videos/Aimisi_TA_Preview_20261215.webp" /></a>
 </p>
 
-<p align="center"><sub>上图为 10 fps 动图预览，点击画面下载原片（2560×1440 / 30 fps / 35 MB / 无音轨）</sub></p>
+<p align="center"><sub>上图为 32 秒节选动图（960×540 / 8 fps）；点击画面下载完整渲染视频：2 分 18 秒 / 2560×1440 / 30 fps / 约 204 MiB / 无音轨。</sub></p>
+
+[观看或下载完整角色渲染技术展示](https://github.com/Aruvelut111/ue5-toon-rendering/releases/download/character-rendering-20261215/Aimisi_TA_Rendering_Showcase_1440p.mp4) · [视频发布页](https://github.com/Aruvelut111/ue5-toon-rendering/releases/tag/character-rendering-20261215)
+
+| 时间 | 展示内容 |
+| --- | --- |
+| 00:00–00:24 | 人形全身、360° 环绕与背面、头发动态材质及附着效果 |
+| 00:24–00:45 | 裙摆正反面与内外层、腿部饰件、靴子近景 |
+| 00:45–01:03 | 固定人物和相机，主光方位与高度扫描，观察面部阴影变化 |
+| 01:03–01:22 | 闭眼微笑、身体与服装的光向响应、源动作短手势 |
+| 01:22–01:39 | 干湿同机位对照、裙摆与腿部湿态细节 |
+| 01:39–02:18 | 机甲转换、全身与背面环绕、装甲近景、WingRun / WingEnergy 效果组 |
+
+视频内带简短技术标注和章节。人物基础朝向固定，环绕由摄像机完成；扫光段移动实际方向光，运行时同步材质光方向。湿态采用显式展示输入，水滴为现有角色侧 Niagara 候选。
 
 ## 特效展示
 
