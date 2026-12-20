@@ -47,6 +47,19 @@ Aimisi 专武与默认摩托的独立 WeaponLab 样本渲染展示。视频由�
 <p align="center">
 <a href="videos/WuWa_Weapon_Render_Showcase_20261202.mp4">观看 37.5 秒武器渲染展示（1920×1080 / 24 fps / 4.44 MB / 无音轨）</a>
 </p>
+
+## 世界渲染展示
+
+自建 UE5 工程中的小岛环境阶段展示：海岸建筑、植被、远景城区，以及日光、黄昏、夜景和受控雨态。
+
+<p align="center">
+<a href="showcases/world-rendering/WuWa_World_Rendering_Showcase.mp4"><img width="100%" alt="UE5 世界渲染阶段展示：小岛、海岸、远景和环境状态截图剪辑" src="showcases/world-rendering/preview.webp" /></a>
+</p>
+
+48 秒 / 1920×1080 / 24 fps / 约 7.53 MiB / 无音轨。由 2026 年 11 月保存的八张 UE5 实际运行截图剪辑并添加轻微推近；这是静态画面展示，并非本次实时录屏。水体、岸线与部分光照差异仍在研究。
+
+[观看或下载视频](showcases/world-rendering/WuWa_World_Rendering_Showcase.mp4) · [截图拼图与来源说明](showcases/world-rendering/README.md)
+
 ## 近景效果
 
 正面头部细节（面部 SDF 阴影、虹膜高光、头环亮边）：
